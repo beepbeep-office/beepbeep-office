@@ -23,6 +23,17 @@
   Sentinelle, analyses sectorielles, accès BODACC / SIREN / RSE, IA appliquée
   (The Good Prompt)
 
+## Guides
+
+Guides pratiques et sourcés (loi n° 47-1775 du 10 septembre 1947, Code rural, Légifrance), un nouveau chaque mois. Index : https://www.beepbeep-office.fr/guides/
+
+- [Seuils de révision coopérative par famille](https://www.beepbeep-office.fr/guides/seuils-revision-cooperative-par-famille/) : SICA, SCOP, SCIC, Coop'HLM : quels seuils déclenchent la révision obligatoire, et quand.
+- [Responsabilités juridiques de l'administrateur](https://www.beepbeep-office.fr/guides/responsabilites-juridiques-administrateur-cooperative/) : Responsabilité civile, pénale, insuffisance d'actif : ce qui engage vraiment un administrateur.
+- [Préparer sa première révision coopérative](https://www.beepbeep-office.fr/guides/preparer-premiere-revision-cooperative-checklist/) : La checklist des documents à réunir, les étapes du contrôle et les pièges à éviter.
+- [Lire les comptes de sa coopérative](https://www.beepbeep-office.fr/guides/lire-comptes-cooperative-administrateur/) : Capital variable, réserves impartageables, ristournes : lire les comptes et poser les bonnes questions.
+- [Réussir l'arrivée d'un nouvel administrateur](https://www.beepbeep-office.fr/guides/reussir-arrivee-nouvel-administrateur-cooperative/) : Mandat, livret d'accueil, parrainage et plan des 100 premiers jours.
+- [Automatiser l'administratif d'une petite coopérative](https://www.beepbeep-office.fr/guides/automatiser-taches-administratives-petite-cooperative/) : Facture électronique 2026-2027, convocations, registres, fichier des associés : par quoi commencer.
+
 ## Réseau
 
 - [Les Indép' de la Révision](https://reviseurs-independants.fr/) : alliance de trois réviseurs
