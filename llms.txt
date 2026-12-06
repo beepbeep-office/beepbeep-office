@@ -17,6 +17,10 @@
 - [Formation des administrateurs](https://www.beepbeep-office.fr/formation-administrateurs/) :
   rôle, responsabilités, lecture des comptes, prise de décision en conseil
   d'administration — sur mesure, en intra
+- [Graine d'administrateur](https://www.beepbeep-office.fr/graine-administrateur/) :
+  module découverte gratuit en ligne pour futurs administrateurs et élus
+  récents de coopératives — rôle du conseil, devoirs, comptes, capital
+  social, révision coopérative ; quiz et avis des participants
 - [Transformation digitale](https://www.beepbeep-office.fr/transformation-digitale/) :
   diagnostic des usages, choix d'outils, conduite du changement, automatisation
 - [LabBBO — Data on Demand](https://www.beepbeep-office.fr/labbbo/) : veille
