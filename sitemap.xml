@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.beepbeep-office.fr/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/revision-cooperative/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/formation-administrateurs/</loc>
@@ -18,15 +18,15 @@
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/transformation-digitale/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/labbbo/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/guides/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/guides/seuils-revision-cooperative-par-famille/</loc>
@@ -51,6 +51,10 @@
   <url>
     <loc>https://www.beepbeep-office.fr/guides/automatiser-taches-administratives-petite-cooperative/</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.beepbeep-office.fr/guides/registres-obligatoires-cooperative/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/mentions-legales/</loc>

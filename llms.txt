@@ -1,8 +1,9 @@
 # BeepBeepOffice (BBO)
 
-> Cabinet d'accompagnement des coopératives françaises : révision coopérative
-> (expertise SICA, SCOP, SCIC, HLM, coopératives de consommateurs), formation
-> des administrateurs, transformation digitale et data on demand (LabBBO).
+> Cabinet d'accompagnement des coopératives françaises (révision
+> coopérative — expertise SICA, SCOP, SCIC, HLM, coopératives de
+> consommateurs — et formation des administrateurs) et des TPE et PME
+> (transformation digitale, data et IA avec le LabBBO).
 
 - Contact : corinne@beepbeep-office.fr
 - Site : https://www.beepbeep-office.fr
@@ -22,10 +23,11 @@
   récents de coopératives — rôle du conseil, devoirs, comptes, capital
   social, révision coopérative ; quiz et avis des participants
 - [Transformation digitale](https://www.beepbeep-office.fr/transformation-digitale/) :
-  diagnostic des usages, choix d'outils, conduite du changement, automatisation
-- [LabBBO — Data on Demand](https://www.beepbeep-office.fr/labbbo/) : veille
-  Sentinelle, analyses sectorielles, accès BODACC / SIREN / RSE, IA appliquée
-  (The Good Prompt)
+  pour TPE, PME et coopératives — facture électronique, diagnostic des
+  usages, choix d'outils, automatisation, conduite du changement
+- [LabBBO — Data on Demand](https://www.beepbeep-office.fr/labbbo/) : pour
+  TPE, PME et coopératives — veille Sentinelle, analyses sectorielles,
+  accès BODACC / SIREN / RSE, IA appliquée (The Good Prompt)
 
 ## Guides
 
@@ -37,6 +39,7 @@ Guides pratiques et sourcés (loi n° 47-1775 du 10 septembre 1947, Code rural, 
 - [Lire les comptes de sa coopérative](https://www.beepbeep-office.fr/guides/lire-comptes-cooperative-administrateur/) : Capital variable, réserves impartageables, ristournes : lire les comptes et poser les bonnes questions.
 - [Réussir l'arrivée d'un nouvel administrateur](https://www.beepbeep-office.fr/guides/reussir-arrivee-nouvel-administrateur-cooperative/) : Mandat, livret d'accueil, parrainage et plan des 100 premiers jours.
 - [Automatiser l'administratif d'une petite coopérative](https://www.beepbeep-office.fr/guides/automatiser-taches-administratives-petite-cooperative/) : Facture électronique 2026-2027, convocations, registres, fichier des associés : par quoi commencer.
+- [Les registres obligatoires d'une coopérative](https://www.beepbeep-office.fr/guides/registres-obligatoires-cooperative/) : PV d'AG et de conseil, fichier des associés, comptabilité, personnel, RGPD : quoi tenir, comment et combien de temps.
 
 ## Réseau
 
