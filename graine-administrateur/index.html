@@ -168,6 +168,21 @@ textarea{min-height:84px;resize:vertical}
   .top .cta-long{display:none}
   .top .cta-short{display:inline}
 }
+/* Avis publiés */
+.reviews{margin:34px 0 10px}
+.reviews .sum{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:6px 0 14px}
+.reviews .sum b{font-family:var(--display);font-weight:400;font-size:44px;line-height:1}
+.reviews .sum span{color:var(--mut);font-size:14px}
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;margin:0;display:flex;flex-direction:column;gap:8px}
+.rv .st{color:var(--acc-text);letter-spacing:2px;font-size:15px}
+.rv blockquote{margin:0;font-size:15px;color:var(--txt)}
+.rv figcaption{margin-top:auto;font-size:13px;color:var(--mut)}
+.rv figcaption b{color:var(--soft);font-weight:500}
+.reviews details{margin-top:12px}
+.reviews summary{cursor:pointer;color:var(--acc-text);font-size:14px}
+.reviews details .rv-grid{margin-top:12px}
+.reviews .rule{font-size:12px;color:var(--mut);margin-top:12px}
 </style>
 </head>
 <body class="side-open">
@@ -208,6 +223,14 @@ textarea{min-height:84px;resize:vertical}
     <div id="devisBody"></div>
   </div>
 </div>
+
+<!-- AVIS PUBLIÉS
+     Collez ici le contenu du fichier « avis-graine-site.json » exporté depuis Cap Qualiopi
+     (menu Avis Graine → Exporter pour le site). Tant que la liste est vide, le bloc d'avis
+     n'apparaît pas sur la page. -->
+<script type="application/json" id="avis-publies">
+{"exporte":"","avis":[]}
+</script>
 
 <script>
 /* =====================================================================
@@ -283,6 +306,7 @@ accueil: () => `
     </ul>
   </div>
   <p class="more"><a href="https://www.beepbeep-office.fr/guides/reussir-arrivee-nouvel-administrateur-cooperative/" target="_blank" rel="noopener">Déjà élu ? Lisez aussi : réussir l'arrivée d'un nouvel administrateur</a></p>
+  ${avisBlock()}
   <p class="mut">Pas d'inscription. Votre progression est gardée sur cet appareil. Le module a été conçu par une réviseuse coopérative qui audite des coopératives depuis plus de 20 ans.</p>`,
 
 conseil: () => `
@@ -408,6 +432,39 @@ let note = 0;
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* ---------- Avis publiés (voir le bloc #avis-publies plus haut) ---------- */
+const AVIS = (()=>{ try{ const d = JSON.parse(document.getElementById("avis-publies").textContent);
+  return (d.avis||[]).filter(a=>a && +a.note>=1 && +a.note<=5).sort((a,b)=>String(b.date).localeCompare(String(a.date))); }catch(e){ return []; } })();
+const avisMoy = () => AVIS.length ? AVIS.reduce((t,a)=>t+(+a.note),0)/AVIS.length : 0;
+const etoiles = n => "★".repeat(n) + "☆".repeat(5-n);
+const dateFr = d => { const x = new Date(d+"T12:00:00"); return isNaN(x) ? "" : x.toLocaleDateString("fr-FR",{month:"long",year:"numeric"}); };
+function avisCarte(a){
+  const qui = [a.fonction, a.typeCoop].filter(Boolean).map(esc).join(" · ");
+  return `<figure class="rv"><div class="st" aria-label="${+a.note} sur 5">${etoiles(+a.note)}</div>
+    ${a.texte?`<blockquote>${esc(a.texte)}</blockquote>`:""}
+    <figcaption><b>${esc(a.nom||"Participant")}</b>${qui?` · ${qui}`:""}${a.date?`<br>${dateFr(a.date)}`:""}</figcaption></figure>`;
+}
+function avisBlock(){
+  if(!AVIS.length) return "";
+  const vis = AVIS.slice(0,6), reste = AVIS.slice(6), m = avisMoy();
+  return `<section class="reviews" aria-labelledby="rvTitle">
+    <div class="kicker" id="rvTitle">ILS ONT SUIVI LE MODULE</div>
+    <div class="sum"><b>${m.toFixed(1).replace(".",",")} / 5</b><span>${etoiles(Math.round(m))} · ${AVIS.length} avis</span></div>
+    <div class="rv-grid">${vis.map(avisCarte).join("")}</div>
+    ${reste.length?`<details><summary>Voir les ${reste.length} autres avis</summary><div class="rv-grid">${reste.map(avisCarte).join("")}</div></details>`:""}
+    <p class="rule">Avis de participants, relus avant publication selon les mêmes règles qu'ils soient positifs ou négatifs. Date indiquée pour chaque avis.</p>
+  </section>`;
+}
+/* Note moyenne ajoutée aux données structurées du module (type Course). */
+(function(){ if(!AVIS.length) return;
+  const el = document.querySelector('script[type="application/ld+json"]'); if(!el) return;
+  try{ const d = JSON.parse(el.textContent);
+    d.aggregateRating = {"@type":"AggregateRating", ratingValue:+avisMoy().toFixed(1), ratingCount:AVIS.length, bestRating:5, worstRating:1};
+    d.review = AVIS.slice(0,10).map(a=>({"@type":"Review", author:{"@type":"Person", name:a.nom||"Participant"}, datePublished:a.date,
+      reviewRating:{"@type":"Rating", ratingValue:+a.note, bestRating:5, worstRating:1}, reviewBody:a.texte||undefined}));
+    el.textContent = JSON.stringify(d); }catch(e){}
+})();
 const isMobile = () => window.matchMedia("(max-width:860px)").matches;
 function setSide(open){ document.body.classList.toggle("side-open", open); }
 
