@@ -42,6 +42,10 @@ Guides pratiques et sourcés (loi n° 47-1775 du 10 septembre 1947, Code rural, 
 - [Les registres obligatoires d'une coopérative](https://www.beepbeep-office.fr/guides/registres-obligatoires-cooperative/) : PV d'AG et de conseil, fichier des associés, comptabilité, personnel, RGPD : quoi tenir, comment et combien de temps.
 - [Fusion Agrial-Terrena : qui propose, qui contrôle, qui décide ?](https://www.beepbeep-office.fr/guides/fusion-agrial-terrena-administrateurs-cooperative/) : rôle du conseil, des associés et de l'Autorité de la concurrence dans une fusion de coopératives, et préparation des administrateurs.
 
+### TPE & PME
+
+- [Facture électronique : choisir sa plateforme agréée avant septembre 2027](https://www.beepbeep-office.fr/guides/facture-electronique-plateforme-agreee-tpe-pme/) : Réception obligatoire depuis septembre 2026, émission au 1er septembre 2027 : 6 critères pour choisir sa plateforme agréée, nouvelles mentions et sanctions.
+
 ## Réseau
 
 - [Les Indép' de la Révision](https://reviseurs-independants.fr/) : alliance de trois réviseurs
