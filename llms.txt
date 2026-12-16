@@ -41,6 +41,7 @@ Guides pratiques et sourcés (loi n° 47-1775 du 10 septembre 1947, Code rural, 
 - [Automatiser l'administratif d'une petite coopérative](https://www.beepbeep-office.fr/guides/automatiser-taches-administratives-petite-cooperative/) : Facture électronique 2026-2027, convocations, registres, fichier des associés : par quoi commencer.
 - [Les registres obligatoires d'une coopérative](https://www.beepbeep-office.fr/guides/registres-obligatoires-cooperative/) : PV d'AG et de conseil, fichier des associés, comptabilité, personnel, RGPD : quoi tenir, comment et combien de temps.
 - [Fusion Agrial-Terrena : qui propose, qui contrôle, qui décide ?](https://www.beepbeep-office.fr/guides/fusion-agrial-terrena-administrateurs-cooperative/) : rôle du conseil, des associés et de l'Autorité de la concurrence dans une fusion de coopératives, et préparation des administrateurs.
+- [Coopératives agricoles : la marge se joue sur trois fronts](https://www.beepbeep-office.fr/guides/marge-cooperatives-agricoles-prix-volume-dette/) : Prix, volume, dette : lire la marge de sa coopérative, simulation d'un point de tarif et 5 questions pour le prochain conseil.
 
 ### TPE & PME
 

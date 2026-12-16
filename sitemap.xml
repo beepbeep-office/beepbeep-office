@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.beepbeep-office.fr/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/revision-cooperative/</loc>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/formation-administrateurs/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/graine-administrateur/</loc>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/guides/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/guides/seuils-revision-cooperative-par-famille/</loc>
@@ -63,6 +63,10 @@
   <url>
     <loc>https://www.beepbeep-office.fr/guides/facture-electronique-plateforme-agreee-tpe-pme/</loc>
     <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.beepbeep-office.fr/guides/marge-cooperatives-agricoles-prix-volume-dette/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://www.beepbeep-office.fr/mentions-legales/</loc>
